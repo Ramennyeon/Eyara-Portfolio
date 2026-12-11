@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8"/>
+        <meta content="width=device-width,initial-scale=1" name="viewport"/>
+        <title>Activities | Eya</title>
+        <link href="../style.css" rel="stylesheet"/>
+        <link href="https://fonts.googleapis.com" rel="preconnect"/>
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Press+Start+2P&amp;display=swap" rel="stylesheet"/>
+        <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" rel="stylesheet"/>
+    </head>
+    <body class="collection-page">
+        <div aria-hidden="true" class="sky"></div>
+        <div aria-hidden="true" class="clouds"></div>
+        <header>
+            <nav aria-label="Main navigation">
+                <a href="../index.html">Home</a>
+                <a href="../pages/about-me-page.html">About me</a>
+                <a aria-current="page" href="../pages/school-works-page.html">School Works</a>
+            </nav>
+        </header>
+        <main class="collection violet">
+            <aside>
+                <a class="return" href="school-works-page.html">← All collections</a>
+                <div class="deck"><img alt="" class="card-layer layer-0" src="../images/schoolWorksVioletCard.png"/><img alt="" class="card-layer layer-1" src="../images/schoolWorksVioletCard.png"/></div>
+                <h1 class="ornate">ACTIVITIES</h1>
+                <p class="subtle">Click a card to reveal it.</p>
+            </aside>
+            <div class="gallery-shell">
+                <section aria-label="Activities collection" class="gallery" tabindex="0">
+                    <article class="work-item" style="--i:0">
+                        <button aria-label="Reveal Module Activity 1" aria-pressed="false" class="flip" type="button">
+                            <span class="flip-inner">
+                                <span class="face back"><img alt="" src="../images/schoolWorksVioletCard.png"/></span>
+                                <span class="face front"><img alt="Module Activity 1" src="../images/module1Preview.png"/></span>
+                            </span>
+                        </button>
+                        <div class="work-meta"><span><small class="card-number">01 / 02</small>Module Activity 1 · PDF</span><button class="preview" data-image="../images/module1Preview.png" data-pdf="../documents/module-1.pdf" data-title="Module Activity 1" type="button">Read PDF</button></div>
+                    </article>
+                    <article class="work-item" style="--i:1">
+                        <button aria-label="Reveal Module Activity 2" aria-pressed="false" class="flip" type="button">
+                            <span class="flip-inner">
+                                <span class="face back"><img alt="" src="../images/schoolWorksVioletCard.png"/></span>
+                                <span class="face front"><img alt="Module Activity 2" src="../images/module2Preview.png"/></span>
+                            </span>
+                        </button>
+                        <div class="work-meta"><span><small class="card-number">02 / 02</small>Module Activity 2 · PDF</span><button class="preview" data-image="../images/module2Preview.png" data-pdf="../documents/module-2.pdf" data-title="Module Activity 2" type="button">Read PDF</button></div>
+                    </article>
+                </section>
+                <div class="gallery-controls">
+                    <button aria-label="Scroll cards left" class="gallery-prev" type="button">←</button>
+                    <div class="gallery-status">
+                        <output>SCROLL TO EXPLORE</output>
+                        <div aria-hidden="true" class="gallery-progress"><span></span></div>
+                    </div>
+                    <button aria-label="Scroll cards right" class="gallery-next" type="button">→</button>
+                </div>
+            </div>
+        </main>
+        <dialog id="preview-dialog">
+            <div class="dialog-head"><h2 id="preview-title"></h2><button aria-label="Close preview" class="close" type="button">✕</button></div>
+            <div class="preview-content">
+                <div class="book-spread"><img alt="" id="preview-image"/><img alt="" hidden="" id="preview-second"/></div>
+                <iframe hidden="" id="preview-pdf" title="Activity PDF"></iframe>
+            </div>
+            <div class="dialog-actions"><a hidden="" id="pdf-link" rel="noopener" target="_blank">Open PDF in new tab ↗</a><span>Press Escape to close.</span></div>
+        </dialog>
+        <footer>© ERA_DEVELOPER 2026</footer>
+        <script defer="True" src="../js/effects.js"></script>
+        <script defer="True" src="../js/collections.js"></script>
+        <script defer="True" src="../js/navigation.js"></script>
+    </body>
+</html>
