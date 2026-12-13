@@ -1,0 +1,148 @@
+
+/* Repository card */
+
+.repository-face {
+    container-type: inline-size;
+}
+
+.repository-card-team {
+    position: absolute;
+    inset: 15.5% 15.5% 20.5%;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+
+    gap: 1px;
+    padding: 3% 1%;
+
+    text-align: center;
+    color: #fff4e5;
+    line-height: 1.18;
+}
+
+.team-heading {
+    font-size: 5.2cqw;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    color: #efd0a4;
+}
+
+.team-member {
+    display: flex;
+    flex-direction: column;
+    gap: 0.2em;
+}
+
+.repository-card-team .team-member strong {
+    font-size: 3.8cqw;
+}
+
+.repository-card-team .team-member small {
+    font-size: 3.25cqw;
+    color: #e5c8a7;
+}
+
+.team-link-hint {
+    font-size: 3.6cqw;
+    color: #f5d6a8;
+
+    border: 1px solid #e5c8a780;
+    border-radius: 5px;
+
+    padding: 0.45em;
+}
+
+
+/* Repository preview */
+
+.is-repository {
+    width: min(620px, 94vw);
+}
+
+.repository-details {
+    width: 100%;
+    max-height: 72dvh;
+    overflow-y: auto;
+
+    padding: clamp(12px, 2vh, 22px);
+
+    border: 1px solid #d9b78e80;
+    border-radius: 12px;
+
+    background: linear-gradient(
+        145deg,
+        #233b63,
+        #101e3d
+    );
+
+    text-align: center;
+    color: #fff4e5;
+}
+
+.repository-eyebrow {
+    color: #e7c497;
+    font-size: 11px;
+    letter-spacing: 0.18em;
+}
+
+.repository-details h3 {
+    font-size: clamp(20px, 3vw, 30px);
+    margin: 8px 0;
+    color: #f0d2a8;
+}
+
+.repository-details p {
+    margin: 5px 0;
+    font-size: 13px;
+}
+
+.repository-preview-team {
+    display: grid;
+    gap: 8px;
+
+    margin: 16px auto;
+    max-width: 460px;
+}
+
+.repository-preview-team .team-member {
+    padding: 7px 5px;
+    border-bottom: 1px solid #d9b78e38;
+}
+
+.repository-preview-team strong {
+    font-size: 14px;
+}
+
+.repository-preview-team small {
+    font-size: 12px;
+    color: #e5c8a7;
+}
+
+
+/* GitHub button */
+
+.repository-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+
+    padding: 10px 18px;
+
+    border-radius: 8px;
+
+    background: #ebcba4;
+    color: #142444;
+
+    font-size: 13px;
+    font-weight: 700;
+    text-decoration: none;
+
+    transition: background 0.2s;
+}
+
+.repository-link:hover,
+.repository-link:focus-visible {
+    background: #fff0d6;
+    color: #142444;
+}
