@@ -1,73 +1,399 @@
+
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="utf-8"/>
-        <meta content="width=device-width,initial-scale=1" name="viewport"/>
-        <title>Exams &amp; Project | Eya</title>
-        <link href="../style.css" rel="stylesheet"/>
-        <link href="https://fonts.googleapis.com" rel="preconnect"/>
-        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Press+Start+2P&amp;display=swap" rel="stylesheet"/>
-        <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" rel="stylesheet"/>
-    </head>
-    <body class="collection-page">
-        <div aria-hidden="true" class="sky"></div>
-        <div aria-hidden="true" class="clouds"></div>
-        <header>
-            <nav aria-label="Main navigation">
-                <a href="../index.html">Home</a>
-                <a href="../pages/about-me-page.html">About me</a>
-                <a aria-current="page" href="../pages/school-works-page.html">School Works</a>
-            </nav>
-        </header>
-        <main class="collection blue">
-            <aside>
-                <a class="return" href="school-works-page.html">← All collections</a>
-                <div class="deck"><img alt="" class="card-layer layer-0" src="../images/schoolWorksBlueCard.png"/><img alt="" class="card-layer layer-1" src="../images/schoolWorksBlueCard.png"/></div>
-                <h1 class="ornate">EXAMS &amp; PROJECT</h1>
-                <p class="subtle">Click a card to reveal it.</p>
-            </aside>
-            <div class="gallery-shell">
-                <section aria-label="Exams &amp; Project collection" class="gallery" tabindex="0">
-                    <article class="work-item" style="--i:0">
-                        <button aria-label="Reveal Midterms" aria-pressed="false" class="flip" type="button">
-                            <span class="flip-inner">
-                                <span class="face back"><img alt="" src="../images/schoolWorksBlueCard.png"/></span>
-                                <span class="face front"><img alt="Midterms" src="../images/midtermsExam.png"/></span>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Exams & Project | Eya</title>
+
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../project-cards.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Press+Start+2P&display=swap" rel="stylesheet">
+
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" rel="stylesheet">
+</head>
+
+<body class="collection-page">
+
+    <div class="sky" aria-hidden="true"></div>
+    <div class="clouds" aria-hidden="true"></div>
+
+    <header>
+        <nav aria-label="Main navigation">
+            <a href="../index.html">Home</a>
+            <a href="about-me-page.html">About me</a>
+            <a href="school-works-page.html" aria-current="page">
+                School Works
+            </a>
+        </nav>
+    </header>
+
+    <main class="collection blue">
+
+        <!-- Collection deck -->
+        <aside>
+            <a class="return" href="school-works-page.html">
+                ← All collections
+            </a>
+
+            <div class="deck">
+                <img class="card-layer layer-0"
+                     src="../images/schoolWorksBlueCard.png"
+                     alt="">
+
+                <img class="card-layer layer-1"
+                     src="../images/schoolWorksBlueCard.png"
+                     alt="">
+            </div>
+
+            <h1 class="ornate">EXAMS & PROJECT</h1>
+            <p class="subtle">Click a card to reveal it.</p>
+        </aside>
+
+        <div class="gallery-shell">
+
+            <section class="gallery"
+                     aria-label="Exams and Project collection"
+                     tabindex="0">
+
+                <!-- Midterms -->
+                <article class="work-item" style="--i:0">
+
+                    <button class="flip"
+                            type="button"
+                            aria-label="Reveal Midterms"
+                            aria-pressed="false">
+
+                        <span class="flip-inner">
+
+                            <span class="face back">
+                                <img src="../images/schoolWorksBlueCard.png"
+                                     alt="">
                             </span>
-                        </button>
-                        <div class="work-meta"><span><small class="card-number">01 / 02</small>Midterms</span><button class="preview" data-image="../images/midtermsExam.png" data-title="Midterms" type="button">View ↗</button></div>
-                    </article>
-                    <article class="work-item" data-rarity="legendary" style="--i:1">
-                        <button aria-label="Reveal Final Project" aria-pressed="false" class="flip" type="button">
-                            <span class="flip-inner">
-                                <span class="face back"><img alt="" src="../images/schoolWorksBlueCard.png"/></span>
-                                <span class="face front"><img alt="Final Project" src="../images/finalProject.png"/></span>
+
+                            <span class="face front">
+                                <img src="../images/midtermsExam.png"
+                                     alt="Midterms">
                             </span>
+
+                        </span>
+                    </button>
+
+                    <div class="work-meta">
+                        <span>
+                            <small class="card-number">01 / 04</small>
+                            Midterms
+                        </span>
+
+                        <button class="preview"
+                                type="button"
+                                data-image="../images/midtermsExam.png"
+                                data-title="Midterms">
+                            View ↗
                         </button>
-                        <div class="work-meta"><span><small class="card-number">02 / 02</small>Final Project · 2 pages</span><button class="preview" data-image="../images/finalProject.png" data-second="../images/finalProjectContinuation.png" data-title="Final Project" type="button">Open book</button></div>
-                    </article>
-                </section>
-                <div class="gallery-controls">
-                    <button aria-label="Scroll cards left" class="gallery-prev" type="button">←</button>
-                    <div class="gallery-status">
-                        <output>SCROLL TO EXPLORE</output>
-                        <div aria-hidden="true" class="gallery-progress"><span></span></div>
                     </div>
-                    <button aria-label="Scroll cards right" class="gallery-next" type="button">→</button>
+
+                </article>
+
+                <!-- Final Project -->
+                <article class="work-item"
+                         data-rarity="legendary"
+                         style="--i:1">
+
+                    <button class="flip"
+                            type="button"
+                            aria-label="Reveal Final Project"
+                            aria-pressed="false">
+
+                        <span class="flip-inner">
+
+                            <span class="face back">
+                                <img src="../images/schoolWorksBlueCard.png"
+                                     alt="">
+                            </span>
+
+                            <span class="face front">
+                                <img src="../images/finalProject.png"
+                                     alt="Final Project">
+                            </span>
+
+                        </span>
+                    </button>
+
+                    <div class="work-meta">
+                        <span>
+                            <small class="card-number">02 / 04</small>
+                            Final Project · 2 pages
+                        </span>
+
+                        <button class="preview"
+                                type="button"
+                                data-image="../images/finalProject.png"
+                                data-second="../images/finalProjectContinuation.png"
+                                data-title="Final Project">
+                            Open book
+                        </button>
+                    </div>
+
+                </article>
+
+                <!-- Project Evaluation -->
+                <article class="work-item" style="--i:2">
+
+                    <button class="flip"
+                            type="button"
+                            aria-label="Reveal Project Evaluation"
+                            aria-pressed="false">
+
+                        <span class="flip-inner">
+
+                            <span class="face back">
+                                <img src="../images/schoolWorksBlueCard.png"
+                                     alt="">
+                            </span>
+
+                            <span class="face front">
+                                <img src="../images/projectEvaluation.png"
+                                     alt="Project Evaluation — 91/100">
+                            </span>
+
+                        </span>
+                    </button>
+
+                    <div class="work-meta">
+                        <span>
+                            <small class="card-number">03 / 04</small>
+                            Project Evaluation · 2 pages
+                        </span>
+
+                        <button class="preview"
+                                type="button"
+                                data-image="../images/projectEvaluation.png"
+                                data-second="../images/projectEvaluationContinuation.png"
+                                data-title="Project Evaluation">
+                            Open book
+                        </button>
+                    </div>
+
+                </article>
+
+                <!-- Project Repository -->
+                <article class="work-item repository-item" style="--i:3">
+
+                    <button class="flip"
+                            type="button"
+                            aria-label="Reveal Project Repository"
+                            aria-pressed="false">
+
+                        <span class="flip-inner">
+
+                            <span class="face back">
+                                <img src="../images/schoolWorksBlueCard.png"
+                                     alt="">
+                            </span>
+
+                            <span class="face front repository-face">
+
+                                <img src="../images/projectRepository.png"
+                                     alt="Project Repository">
+
+                                <span class="repository-card-team">
+
+                                    <span class="team-heading">
+                                        SOFTCODED
+                                    </span>
+
+                                    <span class="team-member">
+                                        <strong>Reyes, Eyara Jadyn H.</strong>
+                                        <small>Project Manager / Backend Developer</small>
+                                    </span>
+
+                                    <span class="team-member">
+                                        <strong>Suarez, Jeff A.</strong>
+                                        <small>Lead Backend Developer</small>
+                                    </span>
+
+                                    <span class="team-member">
+                                        <strong>Santos, Aaran S.</strong>
+                                        <small>Lead UI/UX</small>
+                                    </span>
+
+                                    <span class="team-member">
+                                        <strong>Sarmiento, Elaine L.</strong>
+                                        <small>UI/UX / QA</small>
+                                    </span>
+
+                                    <span class="team-member">
+                                        <strong>Vicente, Jillian S.</strong>
+                                        <small>UI/UX / Product Manager</small>
+                                    </span>
+
+                                    <span class="team-link-hint">
+                                        View repository ↗
+                                    </span>
+
+                                </span>
+
+                            </span>
+                        </span>
+                    </button>
+
+                    <div class="work-meta">
+                        <span>
+                            <small class="card-number">04 / 04</small>
+                            Project Repository
+                        </span>
+
+                        <button class="preview"
+                                type="button"
+                                data-image="../images/projectRepository.png"
+                                data-repository="true"
+                                data-title="Project Repository">
+                            View team
+                        </button>
+                    </div>
+
+                </article>
+
+            </section>
+
+            <!-- Gallery controls -->
+            <div class="gallery-controls">
+
+                <button class="gallery-prev"
+                        type="button"
+                        aria-label="Scroll cards left">
+                    ←
+                </button>
+
+                <div class="gallery-status">
+
+                    <output>SCROLL TO EXPLORE</output>
+
+                    <div class="gallery-progress" aria-hidden="true">
+                        <span></span>
+                    </div>
+
                 </div>
+
+                <button class="gallery-next"
+                        type="button"
+                        aria-label="Scroll cards right">
+                    →
+                </button>
+
             </div>
-        </main>
-        <dialog id="preview-dialog">
-            <div class="dialog-head"><h2 id="preview-title"></h2><button aria-label="Close preview" class="close" type="button">✕</button></div>
-            <div class="preview-content">
-                <div class="book-spread"><img alt="" id="preview-image"/><img alt="" hidden="" id="preview-second"/></div>
-                <iframe hidden="" id="preview-pdf" title="Activity PDF"></iframe>
+
+        </div>
+
+    </main>
+
+    <!-- Preview modal -->
+    <dialog id="preview-dialog">
+
+        <div class="dialog-head">
+            <h2 id="preview-title"></h2>
+
+            <button class="close"
+                    type="button"
+                    aria-label="Close preview">
+                ✕
+            </button>
+        </div>
+
+        <div class="preview-content">
+
+            <div class="book-spread">
+                <img id="preview-image" alt="">
+                <img id="preview-second" alt="" hidden>
             </div>
-            <div class="dialog-actions"><a hidden="" id="pdf-link" rel="noopener" target="_blank">Open PDF in new tab ↗</a><span>Press Escape to close.</span></div>
-        </dialog>
-        <footer>© ERA_DEVELOPER 2026</footer>
-        <script defer="True" src="../js/effects.js"></script>
-        <script defer="True" src="../js/collections.js"></script>
-        <script defer="True" src="../js/navigation.js"></script>
-    </body>
+
+            <!-- Repository details -->
+            <section id="repository-details"
+                     class="repository-details"
+                     aria-label="Project team"
+                     hidden>
+
+                <p class="repository-eyebrow">
+                    SOFTCODED · FINAL PROJECT
+                </p>
+
+                <h3>Tugon’t Agapay</h3>
+
+                <p>Community Complaint and Disaster Report System</p>
+
+                <div class="repository-preview-team">
+
+                    <span class="team-member">
+                        <strong>Reyes, Eyara Jadyn H.</strong>
+                        <small>Project Manager / Backend Developer</small>
+                    </span>
+
+                    <span class="team-member">
+                        <strong>Suarez, Jeff A.</strong>
+                        <small>Lead Backend Developer</small>
+                    </span>
+
+                    <span class="team-member">
+                        <strong>Santos, Aaran S.</strong>
+                        <small>Lead UI/UX</small>
+                    </span>
+
+                    <span class="team-member">
+                        <strong>Sarmiento, Elaine L.</strong>
+                        <small>UI/UX / QA</small>
+                    </span>
+
+                    <span class="team-member">
+                        <strong>Vicente, Jillian S.</strong>
+                        <small>UI/UX / Product Manager</small>
+                    </span>
+
+                </div>
+
+                <a class="repository-link"
+                   href="https://github.com/jeffpoot/tugont-agapay"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    <i class="fa-brands fa-github" aria-hidden="true"></i>
+
+                    View GitHub repository ↗
+                </a>
+
+            </section>
+
+            <iframe id="preview-pdf"
+                    title="Activity PDF"
+                    hidden>
+            </iframe>
+
+        </div>
+
+        <div class="dialog-actions">
+
+            <a id="pdf-link"
+               target="_blank"
+               rel="noopener"
+               hidden>
+                Open PDF in new tab ↗
+            </a>
+
+            <span>Press Escape to close.</span>
+
+        </div>
+
+    </dialog>
+
+    <footer>© ERA_DEVELOPER 2026</footer>
+
+    <script src="../js/effects.js" defer></script>
+    <script src="../js/collections.js" defer></script>
+    <script src="../js/navigation.js" defer></script>
+
+</body>
 </html>
